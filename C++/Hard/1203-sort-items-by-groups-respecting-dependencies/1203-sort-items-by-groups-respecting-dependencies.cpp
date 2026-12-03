@@ -5,8 +5,8 @@ public:
         
 	    for(int i = 0; i < adj.size(); i++) {
 	        if(indegree[i] == 0) {
-	            que.push(i);
-	        }
+	           que.push(i);
+	         }
 	    }
 	    
 	    vector<int> result;
