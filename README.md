@@ -39,6 +39,7 @@ My Leetcode problem solution in C++
 | [1328-break-a-palindrome](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1328-break-a-palindrome/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1360-number-of-days-between-two-dates](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/1360-number-of-days-between-two-dates/) | Easy |
+| [1370-increasing-decreasing-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1370-increasing-decreasing-string/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
@@ -302,6 +303,7 @@ My Leetcode problem solution in C++
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [1370-increasing-decreasing-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1370-increasing-decreasing-string/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
@@ -427,6 +429,7 @@ My Leetcode problem solution in C++
 | [0767-reorganize-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0767-reorganize-string/) | Medium |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1370-increasing-decreasing-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1370-increasing-decreasing-string/) | Easy |
 | [2029-stone-game-ix](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2029-stone-game-ix/) | Medium |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
