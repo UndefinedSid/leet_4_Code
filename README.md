@@ -59,6 +59,7 @@ My Leetcode problem solution in C++
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -241,6 +242,7 @@ My Leetcode problem solution in C++
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3232-find-if-digit-game-can-be-won](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -1101,6 +1103,7 @@ My Leetcode problem solution in C++
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/3934-smallest-unique-subarray/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
@@ -1109,6 +1112,7 @@ My Leetcode problem solution in C++
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/3934-smallest-unique-subarray/) | Hard |
 ## Least Common Multiple
 | Problem Name | Difficulty |
@@ -1138,4 +1142,9 @@ My Leetcode problem solution in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 <!---LeetCode Topics End-->
