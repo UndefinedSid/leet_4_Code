@@ -225,6 +225,7 @@ My Leetcode problem solution in C++
 | [2270-number-of-ways-to-split-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2270-number-of-ways-to-split-array/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2293-min-max-game](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2293-min-max-game/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2410-maximum-matching-of-players-with-trainers/) | Medium |
@@ -315,6 +316,7 @@ My Leetcode problem solution in C++
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2094-finding-3-digit-even-numbers/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -918,6 +920,7 @@ My Leetcode problem solution in C++
 | [2221-find-triangular-sum-of-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2293-min-max-game](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2293-min-max-game/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2460-apply-operations-to-an-array/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3360-stone-removal-game/) | Easy |
