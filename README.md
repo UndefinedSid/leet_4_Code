@@ -40,6 +40,7 @@ My Leetcode problem solution in C++
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1360-number-of-days-between-two-dates](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/1360-number-of-days-between-two-dates/) | Easy |
 | [1370-increasing-decreasing-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1370-increasing-decreasing-string/) | Easy |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
@@ -634,6 +635,7 @@ My Leetcode problem solution in C++
 | [0870-advantage-shuffle](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0870-advantage-shuffle/) | Medium |
 | [0881-boats-to-save-people](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0881-boats-to-save-people/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1861-rotating-the-box](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1861-rotating-the-box/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2410-maximum-matching-of-players-with-trainers/) | Medium |
@@ -1152,6 +1154,7 @@ My Leetcode problem solution in C++
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Trie
