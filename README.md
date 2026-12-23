@@ -55,6 +55,7 @@ My Leetcode problem solution in C++
 | [2213-longest-substring-of-one-repeating-character](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -116,6 +117,7 @@ My Leetcode problem solution in C++
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
@@ -331,6 +333,7 @@ My Leetcode problem solution in C++
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2094-finding-3-digit-even-numbers/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
