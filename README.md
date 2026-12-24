@@ -485,6 +485,7 @@ My Leetcode problem solution in C++
 | [0096-unique-binary-search-trees](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0096-unique-binary-search-trees/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0258-add-digits](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/0258-add-digits/) | Easy |
+| [0319-bulb-switcher](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/0367-valid-perfect-square/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -1178,4 +1179,8 @@ My Leetcode problem solution in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
