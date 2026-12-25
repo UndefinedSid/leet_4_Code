@@ -491,6 +491,7 @@ My Leetcode problem solution in C++
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0877-stone-game](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0877-stone-game/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1140-stone-game-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1140-stone-game-ii/) | Medium |
@@ -713,6 +714,7 @@ My Leetcode problem solution in C++
 | [0226-invert-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0226-invert-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/0301-remove-invalid-parentheses/) | Hard |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -777,6 +779,7 @@ My Leetcode problem solution in C++
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0437-path-sum-iii/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0814-binary-tree-pruning/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1110-delete-nodes-and-return-forest/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -890,6 +893,7 @@ My Leetcode problem solution in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0078-subsets/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1386-cinema-seat-allocation/) | Medium |
 | [2595-number-of-even-and-odd-bits](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2595-number-of-even-and-odd-bits/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
