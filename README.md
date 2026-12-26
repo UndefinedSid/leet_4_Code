@@ -720,6 +720,7 @@ My Leetcode problem solution in C++
 | [0301-remove-invalid-parentheses](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/0301-remove-invalid-parentheses/) | Hard |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -787,6 +788,7 @@ My Leetcode problem solution in C++
 | [0437-path-sum-iii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0437-path-sum-iii/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0814-binary-tree-pruning/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1110-delete-nodes-and-return-forest/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -825,6 +827,7 @@ My Leetcode problem solution in C++
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
@@ -898,6 +901,7 @@ My Leetcode problem solution in C++
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/3620-network-recovery-pathways/) | Hard |
 ## Bit Manipulation
@@ -1200,4 +1204,12 @@ My Leetcode problem solution in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0319-bulb-switcher/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
