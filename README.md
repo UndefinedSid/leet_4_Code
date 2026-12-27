@@ -628,6 +628,7 @@ My Leetcode problem solution in C++
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0200-number-of-islands/) | Medium |
+| [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
@@ -720,6 +721,7 @@ My Leetcode problem solution in C++
 | [0210-course-schedule-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0226-invert-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/0301-remove-invalid-parentheses/) | Hard |
+| [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
@@ -788,6 +790,7 @@ My Leetcode problem solution in C++
 | [0226-invert-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0437-path-sum-iii/) | Medium |
+| [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0623-add-one-row-to-tree/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
@@ -829,6 +832,7 @@ My Leetcode problem solution in C++
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0210-course-schedule-ii/) | Medium |
+| [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
