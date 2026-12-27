@@ -82,6 +82,7 @@ My Leetcode problem solution in C++
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -544,6 +545,7 @@ My Leetcode problem solution in C++
 | [3871-count-commas-in-range-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Hard/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -975,6 +977,7 @@ My Leetcode problem solution in C++
 | [3561-resulting-string-after-adjacent-removals](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
