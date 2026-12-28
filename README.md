@@ -305,6 +305,7 @@ My Leetcode problem solution in C++
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -384,6 +385,7 @@ My Leetcode problem solution in C++
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
