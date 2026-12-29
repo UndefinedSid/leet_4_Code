@@ -634,6 +634,7 @@ My Leetcode problem solution in C++
 | [0200-number-of-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
@@ -731,6 +732,7 @@ My Leetcode problem solution in C++
 | [0672-bulb-switcher-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -802,6 +804,7 @@ My Leetcode problem solution in C++
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0814-binary-tree-pruning/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1110-delete-nodes-and-return-forest/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -842,6 +845,7 @@ My Leetcode problem solution in C++
 | [0547-number-of-provinces](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
@@ -1238,8 +1242,10 @@ My Leetcode problem solution in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 ## Bipartite Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0785-is-graph-bipartite/) | Medium |
+| [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 <!---LeetCode Topics End-->
