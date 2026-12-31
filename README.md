@@ -851,6 +851,7 @@ My Leetcode problem solution in C++
 | [0802-find-eventual-safe-states](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0802-find-eventual-safe-states/) | Medium |
 | [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
