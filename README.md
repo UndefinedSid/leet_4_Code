@@ -643,6 +643,7 @@ My Leetcode problem solution in C++
 | [1254-number-of-closed-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Hard/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1971-find-if-path-exists-in-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2685-count-the-number-of-complete-components/) | Medium |
@@ -744,6 +745,7 @@ My Leetcode problem solution in C++
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -815,6 +817,7 @@ My Leetcode problem solution in C++
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -853,6 +856,7 @@ My Leetcode problem solution in C++
 | [0886-possible-bipartition](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0886-possible-bipartition/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1791-find-center-of-star-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1791-find-center-of-star-graph/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
