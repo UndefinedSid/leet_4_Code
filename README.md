@@ -684,6 +684,7 @@ My Leetcode problem solution in C++
 | [0069-sqrtx](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/0367-valid-perfect-square/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/0875-koko-eating-bananas/) | Medium |
@@ -1128,6 +1129,7 @@ My Leetcode problem solution in C++
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/0278-first-bad-version/) | Easy |
 | [1095-find-in-mountain-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Hard/1095-find-in-mountain-array/) | Hard |
 ## Ternary Search
 | Problem Name | Difficulty |
