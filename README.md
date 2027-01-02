@@ -58,6 +58,7 @@ My Leetcode problem solution in C++
 | [2213-longest-substring-of-one-repeating-character](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2409-count-days-spent-together/) | Easy |
@@ -582,6 +583,7 @@ My Leetcode problem solution in C++
 | ------- | ------- |
 | [0845-longest-mountain-in-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/0845-longest-mountain-in-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Easy/2094-finding-3-digit-even-numbers/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/UndefinedSid/leet_4_Code/tree/main/LeetCode/Medium/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/3345-smallest-divisible-digit-product-i/) | Easy |
@@ -618,6 +620,7 @@ My Leetcode problem solution in C++
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/UndefinedSid/leet_4_Code/tree/main/Python3/Medium/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Easy/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UndefinedSid/leet_4_Code/tree/main/C++/Medium/2410-maximum-matching-of-players-with-trainers/) | Medium |
