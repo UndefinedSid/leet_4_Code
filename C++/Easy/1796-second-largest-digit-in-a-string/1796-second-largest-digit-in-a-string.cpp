@@ -3,22 +3,19 @@ public:
     int secondHighest(string s) {
         int n=s.size();
         sort(s.rbegin(),s.rend());
-        cout << s << '\n';
         bool found=false;
-        set<char> st;
+        char first=0;
 
         for(int i=0;i<n;i++){
             if(! isdigit(s[i])){
                 continue;
-            }else{
-                if(!st.count(s[i])){
-                    if(found)
-                        return s[i]-'0';
-
-                    st.insert(s[i]);
-                    found=true;      
-                }
             }
+            if(! found){
+                first=s[i];
+                found=true;
+            }else if(s[i] != first)
+                return s[i]-'0';
+
         }
         
         return -1;
